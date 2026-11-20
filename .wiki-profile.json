@@ -1,0 +1,32 @@
+{
+  "schema": "rsr/wiki-profile@2",
+  "scopes": [
+    {
+      "scope": "software",
+      "directory": "software-requirements",
+      "idPrefix": "VHS-REQ",
+      "sections": [
+        "Status",
+        "Parent",
+        "Area",
+        "Statement",
+        "Acceptance Criteria",
+        "Agent Work Scope",
+        "Implementation References",
+        "Verification References",
+        "Evidence Files",
+        "Change Guidance",
+        "TestID"
+      ]
+    },
+    {
+      "scope": "test",
+      "directory": "tests",
+      "idPrefix": "TEST",
+      "sections": [
+        "Stimulus",
+        "Required observation"
+      ]
+    }
+  ]
+}

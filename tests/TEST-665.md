@@ -1,0 +1,14 @@
+# TEST-665: evidence granularity: file
+
+## Stimulus
+
+Member commit: vi-history-suite `449e04d74669cbcb8c1f95b063e5335cf4729126`. Run these steps in a clean checkout of it, on linux-x64:
+
+1. `npm ci`
+2. `npx vitest run tests/unit/comparisonReportRuntimeExecution.test.ts`
+
+## Required observation
+
+Each test case below passes at the member commit. Linked requirements, not verified here: VHS-REQ-665.
+
+- `tests/unit/comparisonReportRuntimeExecution.test.ts`
