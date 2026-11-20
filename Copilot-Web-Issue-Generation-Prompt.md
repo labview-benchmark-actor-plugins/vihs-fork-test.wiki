@@ -109,5 +109,5 @@ Reject the wave and return no candidate issues when any of the following occur:
 
 ---
 
-Generated from [docs/requirements/copilot-web-issue-generation-prompt.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/requirements/copilot-web-issue-generation-prompt.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/requirements/copilot-web-issue-generation-prompt.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/requirements/copilot-web-issue-generation-prompt.md) on `develop`. Edit the source in the repository, not this page.
 

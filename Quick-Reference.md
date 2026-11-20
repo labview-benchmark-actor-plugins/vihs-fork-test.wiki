@@ -108,5 +108,5 @@ Settings live under `viHistorySuite.*` (Settings UI: search "VI History").
 
 ---
 
-Generated from [docs/quick-reference.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/quick-reference.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/quick-reference.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/quick-reference.md) on `develop`. Edit the source in the repository, not this page.
 

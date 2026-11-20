@@ -61,7 +61,7 @@ The index and the required structure are enforced by `npm run adr:check`
 
 ---
 
-Generated from [docs/architecture/adr/README.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/architecture/adr/README.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/architecture/adr/README.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/architecture/adr/README.md) on `develop`. Edit the source in the repository, not this page.
 
 
 <!-- sections -->

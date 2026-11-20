@@ -4,7 +4,7 @@
 
 This host is the only place the **Windows-native** half of the mprr dual-source
 pipeline runs on real hardware. The maintainer driver
-[scripts/windows-perfmon-mprr-driver.cjs](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/scripts/windows-perfmon-mprr-driver.cjs)
+[scripts/windows-perfmon-mprr-driver.cjs](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/scripts/windows-perfmon-mprr-driver.cjs)
 (inventory-exempt `.cjs`) drives the shipped `out/reporting/mirror/` +
 `out/reporting/syncDiagnostics/` modules verbatim and writes evidence to
 `win-validation/mprr/` (gitignored):
@@ -37,7 +37,7 @@ node scripts/windows-perfmon-mprr-driver.cjs
 > evidence of the elevated-actor orchestration.
 
 The portable pipeline-composition contract is guarded (no hardware) by
-[tests/unit/windowsPerfmonMprrPipeline.test.ts](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/tests/unit/windowsPerfmonMprrPipeline.test.ts)
+[tests/unit/windowsPerfmonMprrPipeline.test.ts](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/tests/unit/windowsPerfmonMprrPipeline.test.ts)
 ([[VHS-REQ-713]].5); the real Windows-native run is recorded as the
 `winhost-perfmon-mprr-2026-x64` ledger track.
 
@@ -65,7 +65,7 @@ numeric column with `unit`, `description`, and NI waveform properties
 ### 2. Timing-correlation model — `vi-history-suite/timing-correlation@v1`
 
 Produced by `buildTimingCorrelationModel`
-([src/reporting/mirror/timingCorrelationModel.ts](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/src/reporting/mirror/timingCorrelationModel.ts)).
+([src/reporting/mirror/timingCorrelationModel.ts](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/src/reporting/mirror/timingCorrelationModel.ts)).
 It binds the two streams on a per-second grid. Top-level fields: `schema`,
 `schemaVersion`, `fps`, `sampleIntervalSec`, `seconds[]`, `signature`.
 
@@ -88,7 +88,7 @@ The per-run `signature` summary folds it: `perfmonSampleCount`, `frameCount`,
 ### 3. Cross-run signature — `vi-history-suite/timing-correlation-signature@v1`
 
 Produced by `buildTimingCorrelationSignature`
-([src/reporting/mirror/timingCorrelationSignature.ts](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/src/reporting/mirror/timingCorrelationSignature.ts))
+([src/reporting/mirror/timingCorrelationSignature.ts](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/src/reporting/mirror/timingCorrelationSignature.ts))
 from ≥2 per-run `signature` summaries. Fields: `runCount`, `tolerance`,
 `acrossRuns` (each metric an `AcrossRunStat` `{ values, mean, min, max, stddev,
 cov }`), `signatureVector` (`{ effectiveFps, framesPerSecond,
@@ -138,15 +138,15 @@ The capture driver serializes a file-shaped model (`runTag`, `fps`,
 
 ## References
 
-- [AGENTS.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/AGENTS.md) — agent operating guide, gates, board.
-- [.github/prompts/windows-maintainer-validation.prompt.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/.github/prompts/windows-maintainer-validation.prompt.md) — Windows maintainer validation runbook.
-- [scripts/windows-compare-driver.cjs](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/scripts/windows-compare-driver.cjs) — host-native/container compare driver.
-- [scripts/runWindowsRuntimeMatrix.js](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/scripts/runWindowsRuntimeMatrix.js) — the runtime-conflict matrix harness.
-- [docs/requirements/runtime-validation-ledger.json](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/requirements/runtime-validation-ledger.json) — the evidence ledger.
-- [scripts/recordRuntimeValidation.js](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/scripts/recordRuntimeValidation.js) — records a track's validation.
+- [AGENTS.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/AGENTS.md) — agent operating guide, gates, board.
+- [.github/prompts/windows-maintainer-validation.prompt.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/.github/prompts/windows-maintainer-validation.prompt.md) — Windows maintainer validation runbook.
+- [scripts/windows-compare-driver.cjs](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/scripts/windows-compare-driver.cjs) — host-native/container compare driver.
+- [scripts/runWindowsRuntimeMatrix.js](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/scripts/runWindowsRuntimeMatrix.js) — the runtime-conflict matrix harness.
+- [docs/requirements/runtime-validation-ledger.json](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/requirements/runtime-validation-ledger.json) — the evidence ledger.
+- [scripts/recordRuntimeValidation.js](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/scripts/recordRuntimeValidation.js) — records a track's validation.
 - [[Vagrant]] — the separate Vagrant release-attestation host.
 
 ---
 
-Generated from [docs/windows-hardening-host.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/windows-hardening-host.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/windows-hardening-host.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/windows-hardening-host.md) on `develop`. Edit the source in the repository, not this page.
 

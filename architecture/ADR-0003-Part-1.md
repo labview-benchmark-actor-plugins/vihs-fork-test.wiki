@@ -14,7 +14,7 @@
 The comparison runtime can run `CreateComparisonReport` inside a LabVIEW Docker
 container for both the `windows-container` and `linux-container` providers. The
 container image each provider uses is currently fixed in source as two hardcoded
-constants in [comparisonRuntimeLocator.ts](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/src/reporting/comparisonRuntimeLocator.ts):
+constants in [comparisonRuntimeLocator.ts](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/src/reporting/comparisonRuntimeLocator.ts):
 
 ```text
 DEFAULT_WINDOWS_CONTAINER_IMAGE = 'nationalinstruments/labview:2026q1-windows'
@@ -44,7 +44,7 @@ neither enumerates what tags are published on the registry nor what images are
 present locally, so users have no way to see which versions are available.
 
 The host-native detection path already solved the analogous problem for locally
-installed LabVIEW: [labviewInstallCatalog.ts](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/src/tooling/labviewInstallCatalog.ts)
+installed LabVIEW: [labviewInstallCatalog.ts](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/src/tooling/labviewInstallCatalog.ts)
 derives a *range* of supported install candidates from a year span and quarter
 variants rather than hardcoding one install path. The container path has no
 equivalent and is the remaining statically pinned runtime surface.
@@ -157,5 +157,5 @@ requirement text is promoted into `syrs.md`, `srs.md`, `rtm.csv`, and
 
 ---
 
-Generated from [docs/architecture/adr/ADR-0003-dynamic-labview-container-image-selection.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/architecture/adr/ADR-0003-dynamic-labview-container-image-selection.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/architecture/adr/ADR-0003-dynamic-labview-container-image-selection.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/architecture/adr/ADR-0003-dynamic-labview-container-image-selection.md) on `develop`. Edit the source in the repository, not this page.
 

@@ -30,7 +30,7 @@ consume without re-running the failure or re-instrumenting the codebase.
 
 All files start with `schemaVersion: 1`. Bump the constant
 `DIAGNOSTICS_SCHEMA_VERSION` in
-[`src/reporting/diagnostics/diagnosticsRecorder.ts`](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/src/reporting/diagnostics/diagnosticsRecorder.ts)
+[`src/reporting/diagnostics/diagnosticsRecorder.ts`](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/src/reporting/diagnostics/diagnosticsRecorder.ts)
 when changing any payload shape, and document the new shape here.
 
 ### `diagnostics-manifest.json`
@@ -69,7 +69,7 @@ Captured once per `executeComparisonReport` invocation.
 - `cliConnectTimeoutHardening` (Windows host-native + `labview-cli` only;
   [[VHS-REQ-148]]): outcome of writing the configurable connect-window timeout
   into `LabVIEWCLI.ini` before the CLI is spawned. Operator-facing
-  guidance lives in [TROUBLESHOOTING.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/TROUBLESHOOTING.md#cold-launch-comparison-failures-350000-labview-cli-connection-failed).
+  guidance lives in [TROUBLESHOOTING.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/TROUBLESHOOTING.md#cold-launch-comparison-failures-350000-labview-cli-connection-failed).
   Fields:
   - `applied` — `true` when both `OpenAppReferenceTimeoutInSecond` and
     `AfterLaunchOpenAppReferenceTimeoutInSecond` were rewritten this run.
@@ -137,5 +137,5 @@ diagnostic signal (e.g. `failure-classification` absent for a run with a
 
 ---
 
-Generated from [docs/architecture/diagnostics-bundle.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/architecture/diagnostics-bundle.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/architecture/diagnostics-bundle.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/architecture/diagnostics-bundle.md) on `develop`. Edit the source in the repository, not this page.
 

@@ -125,5 +125,5 @@ host-native and the Linux container tolerate the same broken load. Forward paths
 
 ---
 
-Generated from [docs/vhs-req-706-recursive-load-repro-brief.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/vhs-req-706-recursive-load-repro-brief.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/vhs-req-706-recursive-load-repro-brief.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/vhs-req-706-recursive-load-repro-brief.md) on `develop`. Edit the source in the repository, not this page.
 

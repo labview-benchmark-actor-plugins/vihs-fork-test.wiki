@@ -5,8 +5,8 @@
 - Software item: `vi-history-suite`
 - Parent system specification: [[System-Requirements-Specification]]
 - Status: active GitHub-first baseline
-- Traceability matrix: [rtm.csv](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/requirements/rtm.csv)
-- ID registry: [id-index.csv](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/requirements/id-index.csv)
+- Traceability matrix: [rtm.csv](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/requirements/rtm.csv)
+- ID registry: [id-index.csv](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/requirements/id-index.csv)
 
 ## Scope
 
@@ -166,5 +166,5 @@ Each requirement has its own page (141 requirements):
 
 ---
 
-Generated from [docs/requirements/srs.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/requirements/srs.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/requirements/srs.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/requirements/srs.md) on `develop`. Edit the source in the repository, not this page.
 

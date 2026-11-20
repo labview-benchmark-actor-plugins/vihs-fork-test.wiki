@@ -106,7 +106,7 @@ recommended); the extension's own cache lives under the host's
 `globalStorage/<publisher>.vi-history-suite/vi-preview-cache`.
 
 To open a Codespace on **any** LabVIEW repository as a worker, copy
-[`docs/consumer-workflows/codespace-preview-cache.devcontainer.json`](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/consumer-workflows/codespace-preview-cache.devcontainer.json)
+[`docs/consumer-workflows/codespace-preview-cache.devcontainer.json`](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/consumer-workflows/codespace-preview-cache.devcontainer.json)
 into that repository's `.devcontainer/devcontainer.json`: it enables
 Docker-in-Docker, installs the extension, and turns on the preview feature so
 the Codespace is ready to generate and store caches.
@@ -159,5 +159,5 @@ bundle to exchange to consumer loop, at scale.
 
 ---
 
-Generated from [docs/architecture/preview-cache-fabric.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/architecture/preview-cache-fabric.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/architecture/preview-cache-fabric.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/architecture/preview-cache-fabric.md) on `develop`. Edit the source in the repository, not this page.
 

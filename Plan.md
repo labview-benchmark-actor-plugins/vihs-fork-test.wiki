@@ -67,5 +67,5 @@ See also:
 
 ---
 
-Generated from [docs/information-for-users/plan.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/information-for-users/plan.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/information-for-users/plan.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/information-for-users/plan.md) on `develop`. Edit the source in the repository, not this page.
 

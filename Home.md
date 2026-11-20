@@ -1,6 +1,6 @@
-# vi-history-suite Wiki
+# vi-history-suite Wiki (test fork)
 
-The spec-driven documentation of [vi-history-suite](https://github.com/svelderrainruiz/vi-history-suite).
+This is a test fork: fork-and-wiki validation, throwaway.
 
 Every page is generated from the repository's `docs/` folder on `develop` by `wiki_generate.py`. Edit `docs/`, not these pages; a change made here is overwritten.
 

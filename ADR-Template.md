@@ -27,5 +27,5 @@ chosen — and, where useful, what was explicitly rejected.
 
 ---
 
-Generated from [docs/architecture/adr/ADR-template.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/architecture/adr/ADR-template.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/architecture/adr/ADR-template.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/architecture/adr/ADR-template.md) on `develop`. Edit the source in the repository, not this page.
 

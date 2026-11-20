@@ -33,5 +33,5 @@ Maintainer release, runner, and validation operations are documented in
 
 ---
 
-Generated from [docs/development.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/development.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/development.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/development.md) on `develop`. Edit the source in the repository, not this page.
 

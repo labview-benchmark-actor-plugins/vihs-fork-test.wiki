@@ -34,5 +34,5 @@ See also:
 
 ---
 
-Generated from [docs/glossary.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/glossary.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/glossary.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/glossary.md) on `develop`. Edit the source in the repository, not this page.
 

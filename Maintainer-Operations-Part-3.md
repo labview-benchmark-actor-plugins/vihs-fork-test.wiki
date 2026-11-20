@@ -227,5 +227,5 @@ If the Marketplace listing shows stale source or support links after a publish:
 
 ---
 
-Generated from [docs/maintainer-operations.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/maintainer-operations.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/maintainer-operations.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/maintainer-operations.md) on `develop`. Edit the source in the repository, not this page.
 

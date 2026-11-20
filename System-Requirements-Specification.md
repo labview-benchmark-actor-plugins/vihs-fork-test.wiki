@@ -314,5 +314,5 @@ trusted Windows/LabVIEW validation, and optional Vagrant local validation.
 
 ---
 
-Generated from [docs/requirements/syrs.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/requirements/syrs.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/requirements/syrs.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/requirements/syrs.md) on `develop`. Edit the source in the repository, not this page.
 

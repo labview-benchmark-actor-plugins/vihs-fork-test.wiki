@@ -43,5 +43,5 @@ promotable forms remain the real `.github/ISSUE_TEMPLATE/*` and
 
 ---
 
-Generated from [docs/agent-workflows/README.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/agent-workflows/README.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/agent-workflows/README.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/agent-workflows/README.md) on `develop`. Edit the source in the repository, not this page.
 

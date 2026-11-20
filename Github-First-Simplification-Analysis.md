@@ -140,5 +140,5 @@ Verification on this workstation:
 
 ---
 
-Generated from [docs/simplification/github-first-simplification-analysis.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/simplification/github-first-simplification-analysis.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/simplification/github-first-simplification-analysis.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/simplification/github-first-simplification-analysis.md) on `develop`. Edit the source in the repository, not this page.
 

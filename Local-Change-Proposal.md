@@ -61,5 +61,5 @@ npm run adr:check
 
 ---
 
-Generated from [docs/agent-workflows/templates/local-change-proposal.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/agent-workflows/templates/local-change-proposal.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/agent-workflows/templates/local-change-proposal.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/agent-workflows/templates/local-change-proposal.md) on `develop`. Edit the source in the repository, not this page.
 

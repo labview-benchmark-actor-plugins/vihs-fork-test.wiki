@@ -4,7 +4,7 @@ This page is split into 7 parts to stay within the wiki page budget of 16384 byt
 
 ---
 
-Generated from [docs/testing/test-plan.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/testing/test-plan.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/testing/test-plan.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/testing/test-plan.md) on `develop`. Edit the source in the repository, not this page.
 
 
 <!-- sections -->

@@ -10,9 +10,9 @@ intent instead of chat memory.
 | --- | --- |
 | [[System-Requirements-Specification]] | System-level requirements and operating boundaries. |
 | [[Software-Requirements-Specification]] | Active software requirements that agents can target. |
-| [rtm.csv](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/requirements/rtm.csv) | Machine-readable links from requirements to implementation and verification evidence. |
-| [id-index.csv](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/requirements/id-index.csv) | Registry of active, superseded, and retired historical IDs. |
-| [traceability-inventory.csv](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/requirements/traceability-inventory.csv) | File-level traceability classification inventory for RTM coverage audit. |
+| [rtm.csv](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/requirements/rtm.csv) | Machine-readable links from requirements to implementation and verification evidence. |
+| [id-index.csv](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/requirements/id-index.csv) | Registry of active, superseded, and retired historical IDs. |
+| [traceability-inventory.csv](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/requirements/traceability-inventory.csv) | File-level traceability classification inventory for RTM coverage audit. |
 | [[Copilot-Web-Issue-Generation-Prompt]] | Reusable requirement-wave guidance for generating future Copilot Web issues from SRS + RTM evidence. |
 
 ## Agent Workflow Contract
@@ -208,5 +208,5 @@ project.
 
 ---
 
-Generated from [docs/requirements/README.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/requirements/README.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/requirements/README.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/requirements/README.md) on `develop`. Edit the source in the repository, not this page.
 

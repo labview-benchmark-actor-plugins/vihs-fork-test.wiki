@@ -73,5 +73,5 @@ rules remain in Maintainer Operations ([[Maintainer-Operations]]).
 
 ---
 
-Generated from [docs/documentation-workbench.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/documentation-workbench.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/documentation-workbench.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/documentation-workbench.md) on `develop`. Edit the source in the repository, not this page.
 

@@ -71,7 +71,7 @@ year), record it **N/A** in the evidence — that is not a gap.
 > **Known runtime finding (2020 host-native compare):** comparison reports are
 > currently gated to LabVIEW **2025 or newer**
 > (`MINIMUM_COMPARISON_REPORT_LABVIEW_YEAR` in
-> [src/reporting/runtime/labviewVersionSelection.ts](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/src/reporting/runtime/labviewVersionSelection.ts)).
+> [src/reporting/runtime/labviewVersionSelection.ts](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/src/reporting/runtime/labviewVersionSelection.ts)).
 > A host-native **2020** *comparison* is therefore rejected end-to-end today.
 > The runtime-conflict matrix still exercises 2020 as a **selected** version, but
 > real-hardware validation (#2338/#2340) confirmed the minimum-year gate fires
@@ -105,7 +105,7 @@ All drivers run **from the repo root after `npm run compile`** (they load
 
 ### B1. Host-native compare — the present cells
 
-Use [scripts/windows-compare-driver.cjs](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/scripts/windows-compare-driver.cjs)
+Use [scripts/windows-compare-driver.cjs](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/scripts/windows-compare-driver.cjs)
 once per cell (env-var contract in its header). Example (host-native x64 2026):
 
 ```powershell
@@ -139,7 +139,7 @@ no x86 container).
 ### B3. Runtime-conflict matrix (no VS Code needed)
 
 The matrix driver
-[scripts/runWindowsRuntimeMatrix.js](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/scripts/runWindowsRuntimeMatrix.js) is a
+[scripts/runWindowsRuntimeMatrix.js](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/scripts/runWindowsRuntimeMatrix.js) is a
 **30-row scenario manifest** ([[VHS-REQ-713]]) across four families:
 
 | Family | Rows | Host vs Selected | Expected `runtimeBlockedReason` |
@@ -184,7 +184,7 @@ without leaving the operator's configuration changed.
 
 Record **only genuine passing runs** — never fabricate ledger evidence. For each
 validated host-native cell and each validated Windows-container image, record a
-track into [docs/requirements/runtime-validation-ledger.json](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/requirements/runtime-validation-ledger.json):
+track into [docs/requirements/runtime-validation-ledger.json](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/requirements/runtime-validation-ledger.json):
 
 ```powershell
 npm run runtime:validation:record -- --track winhost-2026-x64 --version <build-version> --commit <sha> --evidence "issue:#2335"
@@ -285,5 +285,5 @@ per scenario.
 
 ---
 
-Generated from [docs/windows-hardening-host.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/windows-hardening-host.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/windows-hardening-host.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/windows-hardening-host.md) on `develop`. Edit the source in the repository, not this page.
 

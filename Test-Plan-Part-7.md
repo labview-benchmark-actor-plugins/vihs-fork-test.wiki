@@ -240,5 +240,5 @@ Only test pages are held to that margin. Hub, index and requirement pages are sp
 
 ---
 
-Generated from [docs/testing/test-plan.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/testing/test-plan.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/testing/test-plan.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/testing/test-plan.md) on `develop`. Edit the source in the repository, not this page.
 

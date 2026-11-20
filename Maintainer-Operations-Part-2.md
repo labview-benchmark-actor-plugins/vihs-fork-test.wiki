@@ -290,7 +290,7 @@ with `enforce_trusted_ref: true`, so both share one source of truth.
 
 To review PRs automatically — with no `/comment` or label — a consuming LabVIEW
 repository copies the template
-[docs/consumer-workflows/vi-semantic-review-on-pr.yml](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/consumer-workflows/vi-semantic-review-on-pr.yml)
+[docs/consumer-workflows/vi-semantic-review-on-pr.yml](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/consumer-workflows/vi-semantic-review-on-pr.yml)
 into its own `.github/workflows/` and sets one secret,
 `VI_REVIEW_DISPATCH_TOKEN` (a least-privilege token with `actions: write` on
 `vi-history-suite`). On every PR open/synchronize/reopen the template dispatches
@@ -312,5 +312,5 @@ Key safety properties (asserted by `tests/unit/viSemanticReviewOnPrTemplate.test
 
 ---
 
-Generated from [docs/maintainer-operations.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/maintainer-operations.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/maintainer-operations.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/maintainer-operations.md) on `develop`. Edit the source in the repository, not this page.
 

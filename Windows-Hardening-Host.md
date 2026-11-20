@@ -4,7 +4,7 @@ This page is split into 2 parts to stay within the wiki page budget of 16384 byt
 
 ---
 
-Generated from [docs/windows-hardening-host.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/windows-hardening-host.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/windows-hardening-host.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/windows-hardening-host.md) on `develop`. Edit the source in the repository, not this page.
 
 
 <!-- sections -->

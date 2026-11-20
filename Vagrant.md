@@ -83,7 +83,7 @@ npm run release:readiness:gate   # node scripts/checkReleaseReadiness.js --stric
 It exits nonzero (and prints `Verdict: ATTENTION`) until the gating track's
 `lastValidatedVersion` equals the release version. The same gate also runs a
 CI-safe `box-manifest-integrity` check: it fails closed unless the committed
-[`vagrant/box-manifest.json`](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/vagrant/box-manifest.json) is present, matches
+[`vagrant/box-manifest.json`](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/vagrant/box-manifest.json) is present, matches
 the `vi-history-suite/vagrant-box-manifest@v1` schema, carries a 64-hex
 `sha256` and positive `sizeBytes`, and has a non-empty `recordedForVersion`. It
 does not require `recordedForVersion` to equal the release version — the box is
@@ -150,7 +150,7 @@ Durability checklist for the golden box:
   rebuilt; the manifest's `recordedForVersion` notes the build it was fingerprinted
   against.
 - The rebuild recipe is the `bootstrap`/self-heal provisioning in
-  [`vagrant/provision/`](https://github.com/svelderrainruiz/vi-history-suite/tree/develop/vagrant/provision) plus the packaging steps; verify a
+  [`vagrant/provision/`](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/tree/develop/vagrant/provision) plus the packaging steps; verify a
   rebuilt box with `--verify` (expect a new hash after a rebuild) and re-run the
   release attestation (`npm run vagrant:validate:release`) on it before trusting
   it for a release.
@@ -266,5 +266,5 @@ in-guest comparison remain a local maintainer step.
 
 ---
 
-Generated from [docs/vagrant.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/vagrant.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/vagrant.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/vagrant.md) on `develop`. Edit the source in the repository, not this page.
 

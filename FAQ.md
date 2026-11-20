@@ -34,7 +34,7 @@ Turn on the `viHistorySuite.preview.enabled` setting (on the Docker runtime).
 Opening a `.vi`/`.vit`/`.ctl` then shows a read-only picture of its front panel
 and block diagram. Turn on `viHistorySuite.preview.blockDiagramInteractive` to
 pan, zoom, and step through the diagram's Case/Event/Sequence cases instead of
-seeing a static image. See [README.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/README.md#preview-a-vi).
+seeing a static image. See [README.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/README.md#preview-a-vi).
 
 ### What is a pre-release version and how do I get it?
 
@@ -64,5 +64,5 @@ contacts the network only when you enable it and a version is pinned.
 
 ---
 
-Generated from [docs/faq.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/faq.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/faq.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/faq.md) on `develop`. Edit the source in the repository, not this page.
 

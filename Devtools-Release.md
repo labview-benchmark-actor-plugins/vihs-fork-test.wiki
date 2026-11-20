@@ -13,7 +13,7 @@ release ([[VHS-REQ-609]]) is a separate manual dispatch that an authorized agent
 
 ## What ships
 
-[`docs/devtools-release.manifest.json`](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/devtools-release.manifest.json) is the
+[`docs/devtools-release.manifest.json`](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/devtools-release.manifest.json) is the
 committed **source of truth** for the bundled toolset (schema
 `vi-history-suite/devtools-release@v1`). It lists include globs grouped by
 category (scripts CLIs, `.cjs` drivers, compiled MCP `out/`, requirements docs,
@@ -91,7 +91,7 @@ Related commands and settings:
 
 ## The release workflow
 
-[`.github/workflows/devtools-release.yml`](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/.github/workflows/devtools-release.yml)
+[`.github/workflows/devtools-release.yml`](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/.github/workflows/devtools-release.yml)
 publishes the artifact. It is **dry-run-first**:
 
 - `workflow_dispatch` accepts `channel` and `dry_run` (default **true**). A dry
@@ -125,5 +125,5 @@ The workflow names no Vagrant helper ([[VHS-REQ-599]] alignment).
 
 ---
 
-Generated from [docs/devtools-release.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/devtools-release.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/devtools-release.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/devtools-release.md) on `develop`. Edit the source in the repository, not this page.
 

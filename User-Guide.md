@@ -96,5 +96,5 @@ for details.
 
 ---
 
-Generated from [docs/user-guide.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/user-guide.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/user-guide.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/user-guide.md) on `develop`. Edit the source in the repository, not this page.
 

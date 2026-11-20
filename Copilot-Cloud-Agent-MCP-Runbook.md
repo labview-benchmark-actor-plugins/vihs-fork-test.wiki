@@ -17,7 +17,7 @@ capturing a live cloud-agent run (P-C) are tracked separately in issue #2258.
 
 ## Step 1 — add the setup-steps workflow
 
-Copy [`copilot-setup-steps.yml`](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/consumer-workflows/copilot-setup-steps.yml) into the consumer
+Copy [`copilot-setup-steps.yml`](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/consumer-workflows/copilot-setup-steps.yml) into the consumer
 repo at `.github/workflows/copilot-setup-steps.yml` on the **default branch**.
 
 That workflow runs BEFORE the agent starts (and before the agent firewall is
@@ -116,5 +116,5 @@ containerized comparison.
 
 ---
 
-Generated from [docs/consumer-workflows/copilot-cloud-agent-mcp-runbook.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/consumer-workflows/copilot-cloud-agent-mcp-runbook.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/consumer-workflows/copilot-cloud-agent-mcp-runbook.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/consumer-workflows/copilot-cloud-agent-mcp-runbook.md) on `develop`. Edit the source in the repository, not this page.
 

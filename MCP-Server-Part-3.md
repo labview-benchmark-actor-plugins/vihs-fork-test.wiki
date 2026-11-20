@@ -111,5 +111,5 @@ See also the architecture overview ([[Architecture-Packet]]).
 
 ---
 
-Generated from [docs/mcp-server.md](https://github.com/svelderrainruiz/vi-history-suite/blob/develop/docs/mcp-server.md) on `develop`. Edit the source in the repository, not this page.
+Generated from [docs/mcp-server.md](https://github.com/labview-benchmark-actor-plugins/vihs-fork-test/blob/develop/docs/mcp-server.md) on `develop`. Edit the source in the repository, not this page.
 
